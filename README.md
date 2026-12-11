@@ -9,7 +9,6 @@
   <a href="https://www.youtube.com/channel/UCOL8TmVduJxAqtQP3NP-SkQ/featured"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white"></a>
   <a href="https://www.flickr.com/photos/190002822@N04/"><img alt="Flickr" src="https://img.shields.io/badge/Flickr-0063DC?style=flat-square&logo=flickr&logoColor=white"></a>
   <a href="https://open.spotify.com/user/314px6pmz4bi7e2utur3tfu33i5m"><img alt="Spotify" src="https://img.shields.io/badge/Spotify-1DB954?style=flat-square&logo=spotify&logoColor=white"></a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=njanirudh&color=1967d2&style=flat-square">
 </p>
 
 ---
